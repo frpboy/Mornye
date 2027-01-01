@@ -249,6 +249,7 @@ jobs:
       - name: Upload APK artifact
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
+          retention-days: 7
           name: android-apk
           if-no-files-found: error
           path: |
@@ -389,6 +390,7 @@ jobs:
       - name: Upload IPA artifact
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
+          retention-days: 7
           name: ios-ipa
           path: build/ios/ipa/Mornye-*.ipa
 
@@ -488,6 +490,7 @@ jobs:
       - name: Upload macOS artifact
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
+          retention-days: 7
           name: desktop-release-macos
           if-no-files-found: error
           path: |
@@ -619,6 +622,7 @@ jobs:
       - name: Upload Linux artifacts
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
+          retention-days: 7
           name: desktop-release-linux-${{ matrix.arch }}
           if-no-files-found: error
           path: |
@@ -836,6 +840,7 @@ jobs:
       - name: Upload Windows artifacts
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
+          retention-days: 7
           name: desktop-release-windows-${{ matrix.arch }}
           if-no-files-found: error
           path: |
